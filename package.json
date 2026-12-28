@@ -1,0 +1,12 @@
+{
+  "name": "streamnux-download-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Streamnux static download site with an aggregate download counter",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
