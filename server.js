@@ -24,13 +24,22 @@ const pages = {
   "/contact.html": "contact.html",
   "/styles.css": "styles.css",
   "/app.js": "app.js",
-  "/logo.png": "logo.png"
+  "/logo.png": "logo.png",
+  "/Apps/Screenshot_20261223-095404 (1).jpg": path.join("Apps", "Screenshot_20261223-095404 (1).jpg"),
+  "/Apps/Screenshot_20261229-172342.jpg": path.join("Apps", "Screenshot_20261229-172342.jpg"),
+  "/Apps/Screenshot_20261229-172345.jpg": path.join("Apps", "Screenshot_20261229-172345.jpg"),
+  "/Apps/Screenshot_20261229-172349.jpg": path.join("Apps", "Screenshot_20261229-172349.jpg"),
+  "/Apps/Screenshot_20261229-172353.jpg": path.join("Apps", "Screenshot_20261229-172353.jpg"),
+  "/Apps/Screenshot_20261229-172356.jpg": path.join("Apps", "Screenshot_20261229-172356.jpg"),
+  "/Apps/Screenshot_20261229-172405.jpg": path.join("Apps", "Screenshot_20261229-172405.jpg"),
+  "/Apps/Screenshot_20261229-172437.jpg": path.join("Apps", "Screenshot_20261229-172437.jpg")
 };
 const contentTypes = {
   ".html": "text/html; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
-  ".png": "image/png"
+  ".png": "image/png",
+  ".jpg": "image/jpeg"
 };
 
 function readCount() {
@@ -55,7 +64,7 @@ function saveCount(count) {
 const server = http.createServer((request, response) => {
   let pathname;
   try {
-    pathname = new URL(request.url, "http://localhost").pathname;
+    pathname = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
   } catch {
     response.writeHead(400).end("Bad request");
     return;

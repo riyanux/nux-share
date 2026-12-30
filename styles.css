@@ -72,6 +72,11 @@ h1 span { color: var(--green); }
 .section-heading .eyebrow { margin-bottom: 9px; }
 .section-heading h2 { margin: 0 0 8px; font-size: clamp(20px, 3vw, 27px); letter-spacing: -.035em; }
 .section-heading > p:last-child { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.app-preview { margin-top: 48px; }
+.screen-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.screen-card { min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: linear-gradient(145deg, rgba(22, 33, 28, .94), rgba(17, 25, 22, .9)); }
+.screen-card img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; object-position: top; background: #f5f2e8; }
+.screen-card figcaption { min-height: 50px; display: flex; align-items: center; padding: 11px 14px; color: #dce8dd; font-size: 11px; font-weight: 600; line-height: 1.5; }
 .home-info .details-grid { margin-top: 0; }
 .detail-card { min-height: 166px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(145deg, rgba(22, 33, 28, .94), rgba(17, 25, 22, .9)); }
 .detail-number { color: #7a9d82; font: 700 10px "Segoe UI", Arial, sans-serif; letter-spacing: .1em; }
@@ -115,6 +120,9 @@ h1 span { color: var(--green); }
   .app-tile { width: 150px; height: 150px; }
   .release-card { flex-wrap: wrap; padding: 18px; }
   .release-card .button { width: 100%; }
+  .screen-gallery { grid-template-columns: 1fr; gap: 14px; }
+  .screen-card { max-width: 380px; margin-inline: auto; }
+  .screen-card img { max-height: 620px; aspect-ratio: 9 / 16; }
   .details-grid { grid-template-columns: 1fr; }
   .detail-card { min-height: auto; }
   .detail-card h3 { margin-top: 12px; }
